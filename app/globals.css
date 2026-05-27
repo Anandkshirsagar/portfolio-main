@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Test */
+body {
+  background: yellow;
+}
+
+html {
+  /* scroll-behavior: smooth; */
+}
+
+:root {
+  --bg: #ffffff;
+  --text: #0f172a;
+  --card: #ffffff;
+  --border: #d1d5db;
+  --muted: #4b5563;
+  --nav-text: #6b7280;
+  /* gray-500 */
+  --nav-hover: #111827;
+  /* gray-900 */
+  --nav-active: #000000;
+  --grid-line: #e5e7eb;
+  /* light grid */
+  --glow-color: #6366f1;
+  --button-bg: #111827;
+  --button-text: #ffffff;
+  --button-hover: #000000;
+  --bg-rgb: 255, 255, 255;
+  --tag-bg: #f3f4f6;
+  --tag-text: #111827;
+  --tag-border: #e5e7eb;
+  --input-bg: #ffffff;
+  --input-text: #111827;
+  --input-border: #d1d5db;
+  --input-placeholder: #6b7280;
+}
+
+.dark {
+  --bg: #0b0b0b;
+  --text: #f9fafb;
+  --card: #111111;
+  --border: #374151;
+  --muted: #d1d5db;
+  --nav-text: #9ca3af;
+  /* gray-400 */
+  --nav-hover: #ffffff;
+  --nav-active: #ffffff;
+  --grid-line: #262626;
+  /* dark grid */
+  --glow-color: #818cf8;
+  --button-bg: #f9fafb;
+  --button-text: #111827;
+  --button-hover: #ffffff;
+  --bg-rgb: 11, 11, 11;
+  --tag-bg: #1f2937;
+  --tag-text: #f9fafb;
+  --tag-border: #374151;
+  --input-bg: #111827;
+  --input-text: #f9fafb;
+  --input-border: #374151;
+  --input-placeholder: #9ca3af;
+}
